@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#ff4f81,#ff89b5,#ffe4ef);
+overflow-x:hidden;
+color:white;
+}
+
+/* Floating Hearts */
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+overflow:hidden;
+pointer-events:none;
+z-index:1;
+}
+
+.hearts span{
+position:absolute;
+bottom:-100px;
+font-size:24px;
+animation:float 10s linear infinite;
+opacity:.8;
+}
+
+.hearts span:nth-child(1){left:10%;animation-duration:8s;}
+.hearts span:nth-child(2){left:25%;animation-duration:12s;}
+.hearts span:nth-child(3){left:40%;animation-duration:9s;}
+.hearts span:nth-child(4){left:60%;animation-duration:10s;}
+.hearts span:nth-child(5){left:80%;animation-duration:13s;}
+.hearts span:nth-child(6){left:92%;animation-duration:8s;}
+
+@keyframes float{
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:0;
+}
+30%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+}
+
+.container{
+position:relative;
+z-index:2;
+width:90%;
+max-width:900px;
+margin:auto;
+padding:40px 20px;
+text-align:center;
+}
+
+.photo{
+width:220px;
+height:220px;
+border-radius:50%;
+object-fit:cover;
+border:8px solid white;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+animation:zoom 2s infinite alternate;
+}
+
+@keyframes zoom{
+from{transform:scale(1);}
+to{transform:scale(1.05);}
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:65px;
+margin-top:25px;
+}
+
+.name{
+font-size:34px;
+font-weight:bold;
+margin:10px 0;
+color:#fff8d6;
+}
+
+.message{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(12px);
+padding:25px;
+border-radius:20px;
+margin-top:30px;
+font-size:18px;
+line-height:1.9;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+button{
+margin-top:35px;
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff2d75;
+cursor:pointer;
+font-weight:bold;
+transition:.4s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.music{
+margin-top:20px;
+}
+
+.footer{
+margin-top:40px;
+font-size:14px;
+opacity:.9;
+}
+
+@media(max-width:600px){
+
+h1{
+font-size:48px;
+}
+
+.photo{
+width:180px;
+height:180px;
+}
+
+.message{
+font-size:16px;
+}
+
+.name{
+font-size:28px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hearts">
+<span>❤️</span>
+<span>💕</span>
+<span>💖</span>
+<span>💗</span>
+<span>💘</span>
+<span>💝</span>
+</div>
+
+<div class="container">
+
+<img src="anushka.jpg" class="photo" alt="My Wife">
+
+<h1>Happy Birthday</h1>
+
+<div class="name">❤️ mera pyara se cute sa bachha ❤️</div>
+
+<div class="message">
+
+My Dearest Love,
+
+Happy Birthday to the most beautiful woman in my life.
+
+You are my happiness, my peace, my biggest blessing, and my forever home.
+
+Every day with you feels like the most beautiful gift.
+
+Thank you for filling my life with love, smiles, and unforgettable memories.
+
+May your birthday be as wonderful, kind, and amazing as you are.
+
+I promise to love you today, tomorrow, and forever.
+
+❤️ I Love You More Than Words Can Ever Say ❤️
+
+</div>
+
+<button onclick="celebrate()">
+🎉 Click for Birthday Surprise 🎉
+</button>
+
+<div class="music">
+<audio controls autoplay loop>
+<source src="birthday.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<div class="footer">
+Made with ❤️ Especially for My Forever Love
+</div>
+
+</div>
+
+<script>
+
+function celebrate(){
+
+confetti({
+particleCount:300,
+spread:180,
+origin:{y:.6}
+});
+
+setTimeout(()=>{
+confetti({
+particleCount:150,
+angle:60,
+spread:90,
+origin:{x:0}
+});
+},300);
+
+setTimeout(()=>{
+confetti({
+particleCount:150,
+angle:120,
+spread:90,
+origin:{x:1}
+});
+},600);
+
+}
+
+window.onload=celebrate;
+
+</script>
+
+</body>
+</html>
